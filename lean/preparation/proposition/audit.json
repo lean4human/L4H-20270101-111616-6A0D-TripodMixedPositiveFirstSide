@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The proof handles positive tower with the triangular-number product and negative tower with the regrouped finite product. Both have constant term one.",
+      "clause": "mixed-positive-first",
+      "conclusion": "The coefficient is always a nonnegative integer.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "The defining double sum is locally finite. Geometric expansion and the cited product rearrangements use units with constant term one.",
+      "hypotheses": "The fixed sign choices and any stated positive branch or tower condition apply to the coefficientwise formal integer series.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "Every degree in the mixed family with positive first branch and arbitrary other two signs.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The stated coefficient comparison keeps the source's full degree range.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2b7fca5424397d521b46084d01675d21458044a1440630d70a5f447a75eaceeb",
+  "repository": "lean4human/L4H-20270101-111616-6A0D-TripodMixedPositiveFirstSide",
+  "reviewer_operation": "site-review-4u28zHx7cP8A14kf43DSZmVa_IpEOciUl96oxM59oMo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns every degree in the mixed family with positive first branch and arbitrary other two signs. The coefficient is always a nonnegative integer. The proof handles positive tower with the triangular-number product and negative tower with the regrouped finite product. Both have constant term one. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "58d532f3ef7b209fc5c6eeda5c33768135b24fee0eb5f350e3d5d22aa0feb870",
+  "target_id": "proposition"
+}
